@@ -82,7 +82,7 @@ export default function AdminModal({
       setPinError("");
       setSiteForm(settings);
     } else {
-      setPinError("Incorrect PIN. Default demo PIN is ceylon2027");
+      setPinError("Incorrect PIN. Please try again.");
     }
   };
 
@@ -221,8 +221,6 @@ export default function AdminModal({
                   <h3 className="font-display text-2xl font-bold">Admin Access</h3>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
                     Enter your admin PIN to manage places & live site content.
-                    <br />
-                    Demo PIN: <code className="rounded bg-slate-200 px-1.5 py-0.5 font-bold dark:bg-white/10">ceylon2027</code>
                   </p>
                 </div>
                 <input
