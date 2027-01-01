@@ -35,16 +35,28 @@ import {
 
 const HERO_SLIDES = [
   {
-    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/960px-Sigiriya_%28141688197%29.jpeg",
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/1920px-Sigiriya_%28141688197%29.jpeg",
     caption: "Sigiriya Lion Rock · Cultural Triangle",
   },
   {
-    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Nine_Arches_Bridge.jpg/960px-The_Nine_Arches_Bridge.jpg",
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Nine_Arches_Bridge.jpg/1920px-The_Nine_Arches_Bridge.jpg",
     caption: "Nine Arch Bridge · Ella Highlands",
   },
   {
-    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mirissa-Plage_%283%29.jpg/960px-Mirissa-Plage_%283%29.jpg",
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mirissa-Plage_%283%29.jpg/1920px-Mirissa-Plage_%283%29.jpg",
     caption: "Mirissa Beach · Southern Coast",
+  },
+  {
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/SL_Kandy_asv2020-01_img34_Sacred_Tooth_Temple.jpg/1920px-SL_Kandy_asv2020-01_img34_Sacred_Tooth_Temple.jpg",
+    caption: "Temple of the Tooth · Sacred Kandy",
+  },
+  {
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sri_Lankan_Leopard_At_Yala_National_Park.jpg/1920px-Sri_Lankan_Leopard_At_Yala_National_Park.jpg",
+    caption: "Yala National Park · Wild Leopard",
+  },
+  {
+    url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/1920px-Galle_Fort.jpg",
+    caption: "Galle Fort · Colonial Coastline",
   },
 ];
 
@@ -126,6 +138,11 @@ export default function App() {
   }, [savedTrips]);
 
   useEffect(() => {
+    // Preload all HD hero slideshow images so transitions never flicker
+    HERO_SLIDES.forEach((slide) => {
+      const img = new Image();
+      img.src = slide.url;
+    });
     const id = setInterval(() => {
       setSlideIdx((s) => (s + 1) % HERO_SLIDES.length);
     }, 6500);
