@@ -17,6 +17,7 @@ import {
   Bookmark,
   CheckCircle2,
   Trash2,
+  Settings,
 } from "lucide-react";
 import Season from "./components/Season";
 import Explore from "./components/Explore";
@@ -27,7 +28,15 @@ import Itinerary from "./components/Itinerary";
 import PackingChecklist from "./components/PackingChecklist";
 import Chat from "./components/Chat";
 import Logo from "./components/Logo";
-import places from "./data/places.json";
+import AdminModal from "./components/AdminModal";
+import {
+  loadPlaces,
+  savePlaces,
+  resetPlaces,
+  loadSettings,
+  saveSettings,
+  resetSettings,
+} from "./utils/store";
 import {
   MONTHS,
   FULL_MONTHS,
@@ -63,9 +72,9 @@ const HERO_SLIDES = [
   },
 ];
 
-const STATS = [
-  { value: String(places.length), label: "Iconic Destinations", icon: MapPin, color: "text-gold" },
-  { value: String(places.length), label: "Secret Hidden Gems", icon: Sparkles, color: "text-lagoon-bright" },
+const buildStats = (count) => [
+  { value: String(count), label: "Iconic Destinations", icon: MapPin, color: "text-gold" },
+  { value: String(count), label: "Secret Hidden Gems", icon: Sparkles, color: "text-lagoon-bright" },
   { value: "2", label: "Monsoon Seasons Mapped", icon: Compass, color: "text-emerald-400" },
   { value: "12", label: "Months Optimized", icon: Calendar, color: "text-amber-300" },
 ];
@@ -78,6 +87,9 @@ export default function App() {
       return false;
     }
   });
+  const [adminOpen, setAdminOpen] = useState(false);
+  const [livePlaces, setLivePlaces] = useState(() => loadPlaces());
+  const [settings, setSettings] = useState(() => loadSettings());
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState(null);
   const [slideIdx, setSlideIdx] = useState(0);
@@ -292,6 +304,17 @@ export default function App() {
                 <Heart size={13} className="fill-coral text-coral" /> {wishlist.length}
               </a>
             )}
+            <button
+              aria-label="Open Admin Panel"
+              onClick={() => setAdminOpen(true)}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition ${
+                scrolled
+                  ? "border-slate-200 bg-white text-slate-700 hover:border-gold hover:text-emer dark:border-white/15 dark:bg-white/10 dark:text-slate-200"
+                  : "border-white/30 bg-white/15 text-white backdrop-blur hover:bg-white/25"
+              }`}
+            >
+              <Settings size={14} /> <span className="hidden sm:inline">Admin</span>
+            </button>
             <motion.button
               whileTap={{ scale: 0.88, rotate: 20 }}
               aria-label="Toggle dark mode"
@@ -360,11 +383,11 @@ export default function App() {
             transition={{ duration: 0.65, delay: 0.08 }}
             className="max-w-4xl font-display text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl md:text-7xl"
           >
-            Discover the{" "}
+            {settings.heroTitlePrefix}{" "}
             <span className="bg-gradient-to-r from-amber-300 via-gold to-teal-300 bg-clip-text italic text-transparent">
-              Right Side
+              {settings.heroTitleHighlight}
             </span>{" "}
-            of Sri Lanka, Every Season
+            {settings.heroTitleSuffix}
           </motion.h1>
 
           <motion.p
@@ -373,8 +396,7 @@ export default function App() {
             transition={{ duration: 0.65, delay: 0.18 }}
             className="mt-5 max-w-2xl text-base leading-relaxed text-emerald-50/90 md:text-lg"
           >
-            Two monsoons, one extraordinary island. Instantly uncover sunlit coasts, misty tea
-            mountains, wildlife safaris, and secret hidden gems tailored to your dates.
+            {settings.heroSubtitle}
           </motion.p>
 
           {/* Slide Dots */}
@@ -437,7 +459,7 @@ export default function App() {
       <main className="mx-auto max-w-6xl space-y-20 px-4 py-12">
         {/* Animated Highlights Strip */}
         <section className="grid grid-cols-2 gap-4 md:grid-cols-4">
-          {STATS.map((st, idx) => {
+          {buildStats(livePlaces.length).map((st, idx) => {
             const Icon = st.icon;
             return (
               <motion.div
@@ -470,6 +492,7 @@ export default function App() {
           month={f.month}
           wishlist={wishlist}
           toggleWish={toggleWish}
+          places={livePlaces}
           onQuickPlan={(vibe, month) => plan({ vibe, month })}
         />
 
@@ -481,6 +504,7 @@ export default function App() {
           month={f.month}
           setMonth={(month) => setF({ ...f, month })}
           dark={dark}
+          places={livePlaces}
         />
 
         {/* Itinerary Section */}
@@ -591,8 +615,7 @@ export default function App() {
               </span>
             </div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-emerald-100/80">
-              Your season-aware companion for exploring the Pearl of the Indian Ocean — smarter
-              routes, quieter hidden gems, and unforgettable sunsets.
+              {settings.footerTagline}
             </p>
           </div>
 
@@ -656,11 +679,32 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {/* AI Concierge Chat */}
+      {/* Ceylon AI Live Chat */}
       <Chat
         month={f.month}
         vibe={f.vibe}
         onPlanFromChat={(override) => plan(override)}
+      />
+
+      {/* Admin CMS Modal */}
+      <AdminModal
+        open={adminOpen}
+        onClose={() => setAdminOpen(false)}
+        places={livePlaces}
+        onUpdatePlaces={(next) => {
+          setLivePlaces(next);
+          savePlaces(next);
+        }}
+        onResetPlaces={() => setLivePlaces(resetPlaces())}
+        settings={settings}
+        onUpdateSettings={(next) => {
+          setSettings(next);
+          saveSettings(next);
+        }}
+        onResetSettings={() => setSettings(resetSettings())}
+        wishlistCount={wishlist.length}
+        savedTripsCount={savedTrips.length}
+        showToast={showToast}
       />
     </div>
   );

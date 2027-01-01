@@ -13,7 +13,7 @@ import {
   Search,
   ArrowLeft,
 } from "lucide-react";
-import places from "../data/places.json";
+import placesDefault from "../data/places.json";
 import { MONTHS, VIBES, inSeason, VIBE_GRADIENTS } from "../utils/recommender";
 
 function distKm(a, b) {
@@ -23,7 +23,13 @@ function distKm(a, b) {
   return Math.hypot(x, y) * 6371;
 }
 
-export default function Explore({ month, wishlist, toggleWish, onQuickPlan }) {
+export default function Explore({
+  month,
+  wishlist,
+  toggleWish,
+  onQuickPlan,
+  places = placesDefault,
+}) {
   const [filter, setFilter] = useState("All");
   const [query, setQuery] = useState("");
   const [onlyInSeason, setOnlyInSeason] = useState(false);
@@ -47,7 +53,7 @@ export default function Explore({ month, wishlist, toggleWish, onQuickPlan }) {
         p.hidden_gem_pair.name.toLowerCase().includes(q);
       return matchVibe && matchSeason && matchQuery;
     });
-  }, [filter, onlyInSeason, month, query]);
+  }, [filter, onlyInSeason, month, query, places]);
 
   const visibleItems = showAll ? items : items.slice(0, 12);
 
@@ -66,7 +72,7 @@ export default function Explore({ month, wishlist, toggleWish, onQuickPlan }) {
       .sort((a, b) => a._km - b._km);
     const nearby = withDist.filter((p) => p._km <= 35);
     return nearby.length >= 4 ? nearby.slice(0, 16) : withDist.slice(0, 6);
-  }, [selected]);
+  }, [selected, places]);
 
   return (
     <section id="explore" className="scroll-mt-24 space-y-6">

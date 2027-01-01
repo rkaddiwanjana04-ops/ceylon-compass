@@ -2,10 +2,10 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { CloudSun, Compass, Thermometer, Waves, Sparkles } from "lucide-react";
 import Map from "./Map";
-import places from "../data/places.json";
+import placesDefault from "../data/places.json";
 import { MONTHS, FULL_MONTHS, inSeason, getMonsoonInfo } from "../utils/recommender";
 
-export default function Season({ month, setMonth, dark }) {
+export default function Season({ month, setMonth, dark, places = placesDefault }) {
   const [focusAt, setFocusAt] = useState(null);
   const info = useMemo(() => getMonsoonInfo(month), [month]);
 
@@ -20,11 +20,11 @@ export default function Season({ month, setMonth, dark }) {
           label: `<b>${p.name}</b><br/><span style="color:${good ? "#0D9488" : "#64748b"}">${good ? "In season ✓" : "Off-season"}</span>`,
         };
       }),
-    [month]
+    [month, places]
   );
 
-  const regions = useMemo(() => [...new Set(places.map((p) => p.region))], []);
-  const totalInSeason = useMemo(() => places.filter((p) => inSeason(p, month)).length, [month]);
+  const regions = useMemo(() => [...new Set(places.map((p) => p.region))], [places]);
+  const totalInSeason = useMemo(() => places.filter((p) => inSeason(p, month)).length, [month, places]);
 
   return (
     <section id="seasons" className="scroll-mt-24 space-y-6">
