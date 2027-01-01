@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { askConcierge, checkAiStatus, QUICK_PROMPTS } from "../utils/concierge";
 import { FULL_MONTHS } from "../utils/recommender";
+import Logo from "./Logo";
 
 function RichText({ text }) {
   const parts = String(text || "").split(/(\*\*.*?\*\*|\*[^*]+\*)/g);
@@ -46,7 +47,7 @@ export default function Chat({ month, vibe, onPlanFromChat }) {
   const [log, setLog] = useState([
     {
       me: false,
-      t: "Ayubowan! 🌴 I’m **CeylonAI** — your smart Sri Lanka assistant. Ask me about **any place** (like *Ella*, *Sigiriya*, *Mirissa*), **best beaches**, **hidden gems**, or say *\"Plan a 5 day wildlife trip\"*!",
+      t: "Ayubowan! 🌴 I’m **Ceylon AI** — your smart Sri Lanka travel guide. Ask me about **any place** (like *Ella*, *Sigiriya*, *Nuwara Eliya*), **best beaches**, **hidden gems**, or say *\"Plan a 5 day wildlife trip\"*!",
       cards: [],
     },
   ]);
@@ -114,16 +115,14 @@ export default function Chat({ month, vibe, onPlanFromChat }) {
             {/* Header */}
             <div className="flex items-center justify-between bg-gradient-to-r from-emer via-lagoon to-lagoon-bright px-4 py-3 text-white">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 backdrop-blur">
-                  <Sparkles size={17} />
-                </span>
+                <Logo className="h-9 w-9 shrink-0 rounded-xl shadow-md ring-1 ring-white/25" />
                 <div>
                   <p className="flex items-center gap-1.5 text-sm font-bold leading-tight">
-                    CeylonAI Assistant
+                    Ceylon AI
                     <span className="h-2 w-2 rounded-full bg-emerald-300 animate-pulse" />
                   </p>
                   <p className="text-[11px] text-white/85">
-                    {aiMode === "gemini" ? "Gemini AI Live" : "Local Smart Mode"} · {FULL_MONTHS[month - 1]}
+                    {aiMode === "gemini" ? "Ceylon AI Live" : "Ceylon AI · Smart Mode"} · {FULL_MONTHS[month - 1]}
                   </p>
                 </div>
               </div>
@@ -306,7 +305,7 @@ export default function Chat({ month, vibe, onPlanFromChat }) {
             onClick={() => setOpen(true)}
             className="hidden rounded-full border border-white/60 bg-white/90 px-3.5 py-1.5 text-xs font-bold text-emer shadow-lg backdrop-blur transition hover:scale-105 dark:border-white/15 dark:bg-[#0B1B16]/90 dark:text-gold sm:block"
           >
-            Ask CeylonAI ✨
+            Ask Ceylon AI ✨
           </motion.button>
         )}
         <div className="relative">

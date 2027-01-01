@@ -13,7 +13,6 @@ import {
   Compass,
   Calendar,
   MapPin,
-  Palmtree,
   ArrowRight,
   Bookmark,
   CheckCircle2,
@@ -24,6 +23,7 @@ import Explore from "./components/Explore";
 import Itinerary from "./components/Itinerary";
 import PackingChecklist from "./components/PackingChecklist";
 import Chat from "./components/Chat";
+import Logo from "./components/Logo";
 import places from "./data/places.json";
 import {
   MONTHS,
@@ -224,14 +224,14 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4">
           <a
             href="#"
-            className={`flex items-center gap-2 font-display text-2xl font-bold tracking-tight transition ${
+            className={`flex items-center gap-2.5 font-display text-2xl font-bold tracking-tight transition ${
               scrolled ? "text-emer dark:text-white" : "text-white"
             }`}
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-gold to-gold-deep text-white shadow-glow">
-              <Palmtree size={18} />
+            <Logo className="h-9 w-9 shrink-0 shadow-lg rounded-xl" />
+            <span>
+              Ceylon <span className="text-gold">Compass</span>
             </span>
-            Ceylon<span className="text-gold">AI</span>
           </a>
 
           <div
@@ -549,11 +549,11 @@ export default function App() {
       <footer className="relative mt-20 bg-gradient-to-br from-emer-deep via-emer to-lagoon px-4 pb-12 pt-16 text-white">
         <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-3">
           <div>
-            <div className="flex items-center gap-2 font-display text-2xl font-bold">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-gold to-gold-deep shadow-glow">
-                <Palmtree size={18} />
+            <div className="flex items-center gap-2.5 font-display text-2xl font-bold">
+              <Logo className="h-9 w-9 shrink-0 shadow-lg rounded-xl" />
+              <span>
+                Ceylon <span className="text-amber-300">Compass</span>
               </span>
-              Ceylon<span className="text-amber-300">AI</span>
             </div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-emerald-100/80">
               Your season-aware companion for exploring the Pearl of the Indian Ocean — smarter
@@ -595,8 +595,8 @@ export default function App() {
           </div>
         </div>
         <div className="mx-auto mt-10 max-w-6xl border-t border-white/15 pt-6 text-center text-xs text-emerald-100/70">
-          © {new Date().getFullYear()} CeylonAI · Built with React, Vite, Tailwind, Leaflet &
-          Framer Motion · Approximate fees & travel times.
+          © {new Date().getFullYear()} Ceylon Compass · Powered by Ceylon AI · Built with React,
+          Vite, Tailwind, Leaflet & Framer Motion.
         </div>
       </footer>
 
