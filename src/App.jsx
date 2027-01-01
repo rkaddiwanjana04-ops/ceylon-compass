@@ -20,6 +20,9 @@ import {
 } from "lucide-react";
 import Season from "./components/Season";
 import Explore from "./components/Explore";
+import Templates from "./components/Templates";
+import TravelGuide from "./components/TravelGuide";
+import Faq from "./components/Faq";
 import Itinerary from "./components/Itinerary";
 import PackingChecklist from "./components/PackingChecklist";
 import Chat from "./components/Chat";
@@ -259,14 +262,20 @@ export default function App() {
             <a href="#explore" className="transition hover:text-gold">
               Explore
             </a>
+            <a href="#routes" className="transition hover:text-gold">
+              Routes
+            </a>
             <a href="#seasons" className="transition hover:text-gold">
               Seasons
+            </a>
+            <a href="#guide" className="transition hover:text-gold">
+              Guide
             </a>
             <a href="#itinerary" className="transition hover:text-gold">
               Itinerary
             </a>
-            <a href="#packing" className="transition hover:text-gold">
-              Packing
+            <a href="#faq" className="transition hover:text-gold">
+              FAQ
             </a>
           </div>
 
@@ -464,6 +473,9 @@ export default function App() {
           onQuickPlan={(vibe, month) => plan({ vibe, month })}
         />
 
+        {/* Curated Signature Journeys */}
+        <Templates onSelectTemplate={(cfg) => plan(cfg)} />
+
         {/* Dual Monsoon Season Explorer */}
         <Season
           month={f.month}
@@ -560,6 +572,12 @@ export default function App() {
         <div id="packing" className="scroll-mt-24">
           <PackingChecklist month={f.month} vibe={f.vibe} />
         </div>
+
+        {/* Complete Visitor Handbook (Food, Transport, Visa/Currency, Culture) */}
+        <TravelGuide />
+
+        {/* Traveler FAQ Accordion */}
+        <Faq />
       </main>
 
       {/* Rich Tropical Footer */}
@@ -597,16 +615,22 @@ export default function App() {
             <h4 className="font-bold uppercase tracking-wider text-amber-300">Quick Links</h4>
             <div className="flex flex-col gap-1.5 text-emerald-50/90">
               <a href="#explore" className="hover:text-amber-300">
-                Explore Destinations
+                Explore 65 Destinations
+              </a>
+              <a href="#routes" className="hover:text-amber-300">
+                Signature Journeys
               </a>
               <a href="#seasons" className="hover:text-amber-300">
-                Season Explorer Map
+                Dual-Monsoon Map
+              </a>
+              <a href="#guide" className="hover:text-amber-300">
+                Visitor Handbook & Currency
               </a>
               <a href="#itinerary" className="hover:text-amber-300">
                 Trip Itinerary Builder
               </a>
-              <a href="#packing" className="hover:text-amber-300">
-                Smart Packing Checklist
+              <a href="#faq" className="hover:text-amber-300">
+                Traveler FAQ
               </a>
             </div>
           </div>
