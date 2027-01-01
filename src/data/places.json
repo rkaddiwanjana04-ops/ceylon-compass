@@ -1,0 +1,2138 @@
+[
+ {
+  "id": 1,
+  "name": "Jaffna",
+  "region": "North",
+  "coordinates": [
+   9.661,
+   80.025
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Delft Island",
+   "coordinates": [
+    9.52,
+    79.69
+   ],
+   "entry_fee_usd": 2
+  },
+  "description": "Nallur temple and island causeways.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kandaswamy_koil-2-nallur-jaffna-Sri_Lanka.jpg/960px-Kandaswamy_koil-2-nallur-jaffna-Sri_Lanka.jpg"
+ },
+ {
+  "id": 2,
+  "name": "Wilpattu",
+  "region": "Wildlife",
+  "coordinates": [
+   8.458,
+   80.046
+  ],
+  "best_months": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Kalpitiya Lagoon",
+   "coordinates": [
+    8.23,
+    79.77
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Quiet leopard country with lake-dotted forest.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/WilpattuNationalPark-April2014_%283%29.JPG/960px-WilpattuNationalPark-April2014_%283%29.JPG"
+ },
+ {
+  "id": 3,
+  "name": "Anuradhapura",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   8.311,
+   80.404
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 30,
+  "hidden_gem_pair": {
+   "name": "Mihintale",
+   "coordinates": [
+    8.35,
+    80.51
+   ],
+   "entry_fee_usd": 4
+  },
+  "description": "Ancient capital of giant stupas.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg/960px-SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg"
+ },
+ {
+  "id": 4,
+  "name": "Trincomalee",
+  "region": "East Coast",
+  "coordinates": [
+   8.587,
+   81.215
+  ],
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Beaches"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Marble Beach",
+   "coordinates": [
+    8.5,
+    81.21
+   ],
+   "entry_fee_usd": 1
+  },
+  "description": "Calm bays and Koneswaram temple.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Koneswaram_temple_of_Trincomalee_02.jpg/960px-Koneswaram_temple_of_Trincomalee_02.jpg"
+ },
+ {
+  "id": 5,
+  "name": "Pasikudah",
+  "region": "East Coast",
+  "coordinates": [
+   7.93,
+   81.561
+  ],
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Beaches"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Kalkudah Beach",
+   "coordinates": [
+    7.92,
+    81.57
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Long, shallow turquoise bay.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sea_waves_in_passikudah_srilanka.jpg/960px-Sea_waves_in_passikudah_srilanka.jpg"
+ },
+ {
+  "id": 6,
+  "name": "Polonnaruwa",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   7.94,
+   81
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 30,
+  "hidden_gem_pair": {
+   "name": "Dimbulagala",
+   "coordinates": [
+    7.86,
+    81.12
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Ruined medieval city, best by bicycle.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Polonnaruwa_01.jpg/960px-Polonnaruwa_01.jpg"
+ },
+ {
+  "id": 7,
+  "name": "Minneriya",
+  "region": "Wildlife",
+  "coordinates": [
+   8.034,
+   80.9
+  ],
+  "best_months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Kaudulla Park",
+   "coordinates": [
+    8.16,
+    80.91
+   ],
+   "entry_fee_usd": 25
+  },
+  "description": "The great elephant gathering.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Elephants_of_Minneriya_National_Park%2C_Sri_Lanka.jpg/960px-Elephants_of_Minneriya_National_Park%2C_Sri_Lanka.jpg"
+ },
+ {
+  "id": 8,
+  "name": "Sigiriya Rock",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   7.957,
+   80.76
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Adventure"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 35,
+  "hidden_gem_pair": {
+   "name": "Pidurangala Rock",
+   "coordinates": [
+    7.967,
+    80.762
+   ],
+   "entry_fee_usd": 3
+  },
+  "description": "Rock fortress with frescoes.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/960px-Sigiriya_%28141688197%29.jpeg"
+ },
+ {
+  "id": 9,
+  "name": "Dambulla Cave Temple",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   7.857,
+   80.649
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 10,
+  "hidden_gem_pair": {
+   "name": "Ritigala",
+   "coordinates": [
+    8.117,
+    80.665
+   ],
+   "entry_fee_usd": 8
+  },
+  "description": "Painted cave shrines.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dambulla-buddhastupa.jpg/960px-Dambulla-buddhastupa.jpg"
+ },
+ {
+  "id": 10,
+  "name": "Kandy",
+  "region": "Hill Country",
+  "coordinates": [
+   7.294,
+   80.641
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Hill Country"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 10,
+  "hidden_gem_pair": {
+   "name": "Hanthana Range",
+   "coordinates": [
+    7.25,
+    80.63
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Temple of the Tooth and lake.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/SL_Kandy_asv2020-01_img34_Sacred_Tooth_Temple.jpg/960px-SL_Kandy_asv2020-01_img34_Sacred_Tooth_Temple.jpg"
+ },
+ {
+  "id": 11,
+  "name": "Nuwara Eliya",
+  "region": "Hill Country",
+  "coordinates": [
+   6.95,
+   80.789
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Hill Country"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Lover's Leap Falls",
+   "coordinates": [
+    6.98,
+    80.78
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Tea estates and cool air.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/NuwaraEliya_from_top.jpg/960px-NuwaraEliya_from_top.jpg"
+ },
+ {
+  "id": 12,
+  "name": "Horton Plains",
+  "region": "Hill Country",
+  "coordinates": [
+   6.802,
+   80.807
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Hill Country",
+   "Wildlife"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Devon Falls",
+   "coordinates": [
+    6.95,
+    80.63
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Cloud-forest hike to World's End.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Srilankamountainforest.jpg/960px-Srilankamountainforest.jpg"
+ },
+ {
+  "id": 13,
+  "name": "Ella",
+  "region": "Hill Country",
+  "coordinates": [
+   6.867,
+   81.047
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Diyaluma Falls",
+   "coordinates": [
+    6.733,
+    81.031
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Nine Arch Bridge and ridge walks.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Nine_Arches_Bridge.jpg/960px-The_Nine_Arches_Bridge.jpg"
+ },
+ {
+  "id": 14,
+  "name": "Arugam Bay",
+  "region": "East Coast",
+  "coordinates": [
+   6.84,
+   81.836
+  ],
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Peanut Farm Beach",
+   "coordinates": [
+    6.78,
+    81.82
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Point-break surfing.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Beach_of_Arugam_Bay.jpg/960px-Beach_of_Arugam_Bay.jpg"
+ },
+ {
+  "id": 15,
+  "name": "Yala",
+  "region": "Wildlife",
+  "coordinates": [
+   6.372,
+   81.52
+  ],
+  "best_months": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Bundala Park",
+   "coordinates": [
+    6.19,
+    81.22
+   ],
+   "entry_fee_usd": 12
+  },
+  "description": "Leopard safaris by jeep.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sri_Lankan_Leopard_At_Yala_National_Park.jpg/960px-Sri_Lankan_Leopard_At_Yala_National_Park.jpg"
+ },
+ {
+  "id": 16,
+  "name": "Mirissa",
+  "region": "South Coast",
+  "coordinates": [
+   5.948,
+   80.459
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Wildlife"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Hiriketiya",
+   "coordinates": [
+    5.962,
+    80.715
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Whale watching and palm coves.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mirissa-Plage_%283%29.jpg/960px-Mirissa-Plage_%283%29.jpg"
+ },
+ {
+  "id": 17,
+  "name": "Weligama",
+  "region": "South Coast",
+  "coordinates": [
+   5.975,
+   80.43
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Midigama",
+   "coordinates": [
+    5.963,
+    80.383
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Gentle beginner surf.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Weligama_beach_%284%29.jpg/960px-Weligama_beach_%284%29.jpg"
+ },
+ {
+  "id": 18,
+  "name": "Galle Fort",
+  "region": "South Coast",
+  "coordinates": [
+   6.027,
+   80.217
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Beaches"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Koggala Lake",
+   "coordinates": [
+    5.99,
+    80.33
+   ],
+   "entry_fee_usd": 8
+  },
+  "description": "Walled Dutch-era old town.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/960px-Galle_Fort.jpg"
+ },
+ {
+  "id": 19,
+  "name": "Unawatuna",
+  "region": "South Coast",
+  "coordinates": [
+   6.01,
+   80.249
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Beaches"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Jungle Beach",
+   "coordinates": [
+    6.019,
+    80.239
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Swimmable bay.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Unawatuna.jpg/960px-Unawatuna.jpg"
+ },
+ {
+  "id": 20,
+  "name": "Bentota",
+  "region": "West Coast",
+  "coordinates": [
+   6.421,
+   79.999
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Induruwa Beach",
+   "coordinates": [
+    6.37,
+    80.01
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "River watersports and wide sands.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bentota_Beach_-_panoramio.jpg/960px-Bentota_Beach_-_panoramio.jpg"
+ },
+ {
+  "id": 21,
+  "name": "Colombo",
+  "region": "West Coast",
+  "coordinates": [
+   6.9271,
+   79.8612
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Mount Lavinia Beach",
+   "coordinates": [
+    6.833,
+    79.863
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Vibrant capital blending Galle Face sunsets, Gangaramaya temple, and Lotus Tower views.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Colombo_city_skyline_at_night.png/960px-Colombo_city_skyline_at_night.png"
+ },
+ {
+  "id": 22,
+  "name": "Negombo",
+  "region": "West Coast",
+  "coordinates": [
+   7.2008,
+   79.8737
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Culture"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Muthurajawela Wetlands",
+   "coordinates": [
+    7.065,
+    79.86
+   ],
+   "entry_fee_usd": 8
+  },
+  "description": "Coastal lagoon town famous for Dutch canals, fish markets, and golden sunsets near the airport.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Negombo_Beach_resort_pool_%28Unsplash%29.jpg/960px-Negombo_Beach_resort_pool_%28Unsplash%29.jpg"
+ },
+ {
+  "id": 23,
+  "name": "Kalpitiya",
+  "region": "North West",
+  "coordinates": [
+   8.2333,
+   79.7667
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure",
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Bar Reef Marine Sanctuary",
+   "coordinates": [
+    8.37,
+    79.72
+   ],
+   "entry_fee_usd": 15
+  },
+  "description": "Premier kitesurfing peninsula with spinner dolphin pods and coral-rich lagoons.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/SL_Kalpitiya_asv2020-01_img4_Fishery_harbour.jpg/960px-SL_Kalpitiya_asv2020-01_img4_Fishery_harbour.jpg"
+ },
+ {
+  "id": 24,
+  "name": "Hikkaduwa",
+  "region": "South Coast",
+  "coordinates": [
+   6.1395,
+   80.1063
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Dodanduwa Beach",
+   "coordinates": [
+    6.103,
+    80.128
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Lively reef-break surf town where green sea turtles glide right up to the shoreline.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hikkaduwa3.JPG/960px-Hikkaduwa3.JPG"
+ },
+ {
+  "id": 25,
+  "name": "Nagadeepa Island",
+  "region": "North",
+  "coordinates": [
+   9.608,
+   79.776
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Culture"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Kayts Island",
+   "coordinates": [
+    9.69,
+    79.86
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Sacred island pilgrimage site reached by ferry, home to an ancient Buddhist stupa and kovil.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nainativu_Gopuram.jpg"
+ },
+ {
+  "id": 26,
+  "name": "Point Pedro",
+  "region": "North",
+  "coordinates": [
+   9.8167,
+   80.2333
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Culture"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Casuarina Beach",
+   "coordinates": [
+    9.76,
+    79.88
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Northernmost tip of Sri Lanka with rugged coral shores, historic lighthouse, and coastal calm.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kottuvasal.jpg/960px-Kottuvasal.jpg"
+ },
+ {
+  "id": 27,
+  "name": "Mannar Island",
+  "region": "North",
+  "coordinates": [
+   8.98,
+   79.9
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Talaimannar Pier",
+   "coordinates": [
+    9.105,
+    79.731
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Remote island of ancient baobab trees, wild donkeys, Portuguese fort ruins, and Adam's Bridge.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pooneryn_fort.JPG/960px-Pooneryn_fort.JPG"
+ },
+ {
+  "id": 28,
+  "name": "Pigeon Island",
+  "region": "East Coast",
+  "coordinates": [
+   8.722,
+   81.203
+  ],
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Wildlife",
+   "Adventure"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Nilaveli Beach",
+   "coordinates": [
+    8.69,
+    81.19
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Marine national park offering crystal-clear snorkeling with reef sharks and turtles.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pigeon_Island_National_Park%2C_Trincomalee.jpg/960px-Pigeon_Island_National_Park%2C_Trincomalee.jpg"
+ },
+ {
+  "id": 29,
+  "name": "Batticaloa",
+  "region": "East Coast",
+  "coordinates": [
+   7.731,
+   81.6747
+  ],
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Beaches"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Kallady Beach",
+   "coordinates": [
+    7.717,
+    81.72
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Serene eastern lagoon city famous for its Dutch fort, lighthouse, and legendary singing fish.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sea_Fishing%2C_Batticaloa.jpg/960px-Sea_Fishing%2C_Batticaloa.jpg"
+ },
+ {
+  "id": 30,
+  "name": "Kumana National Park",
+  "region": "Wildlife",
+  "coordinates": [
+   6.5667,
+   81.7
+  ],
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 30,
+  "hidden_gem_pair": {
+   "name": "Okanda Beach",
+   "coordinates": [
+    6.652,
+    81.773
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Uncrowded eastern wilderness renowned for nesting waterbirds, elephants, and elusive leopards.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kumana_National_Park_%28Kudumbigala_Sanctuary%29.JPG/960px-Kumana_National_Park_%28Kudumbigala_Sanctuary%29.JPG"
+ },
+ {
+  "id": 31,
+  "name": "Mihintale",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   8.3506,
+   80.5108
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Adventure"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 5,
+  "hidden_gem_pair": {
+   "name": "Aukana Buddha Statue",
+   "coordinates": [
+    8.009,
+    80.513
+   ],
+   "entry_fee_usd": 5
+  },
+  "description": "Sacred mountain peak with 1,840 stone steps marking the birthplace of Buddhism in Sri Lanka.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Mihintale_Rock.jpg/960px-Mihintale_Rock.jpg"
+ },
+ {
+  "id": 32,
+  "name": "Yapahuwa",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   7.832,
+   80.312
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Adventure"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 5,
+  "hidden_gem_pair": {
+   "name": "Panduwasnuwara",
+   "coordinates": [
+    7.606,
+    80.114
+   ],
+   "entry_fee_usd": 3
+  },
+  "description": "Dramatic 13th-century rock fortress crowned by an intricately carved stone stairway.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Yapahuwa_Rock_Fortress.jpg/960px-Yapahuwa_Rock_Fortress.jpg"
+ },
+ {
+  "id": 33,
+  "name": "Ritigala",
+  "region": "Cultural Triangle",
+  "coordinates": [
+   8.111,
+   80.66
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Wildlife"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 5,
+  "hidden_gem_pair": {
+   "name": "Namal Uyana",
+   "coordinates": [
+    8.067,
+    80.55
+   ],
+   "entry_fee_usd": 4
+  },
+  "description": "Mystical ancient forest monastery wrapped in giant mossy trees and cool mountain air.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ritigala.jpg"
+ },
+ {
+  "id": 34,
+  "name": "Udawalawe",
+  "region": "Wildlife",
+  "coordinates": [
+   6.438,
+   80.888
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 30,
+  "hidden_gem_pair": {
+   "name": "Madunagala Hot Springs",
+   "coordinates": [
+    6.256,
+    80.985
+   ],
+   "entry_fee_usd": 2
+  },
+  "description": "Golden grasslands around a vast reservoir offering near-guaranteed wild elephant sightings.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Udawalawe_National_Park_%28Udawalawa_Reservoir%29.jpg/960px-Udawalawe_National_Park_%28Udawalawa_Reservoir%29.jpg"
+ },
+ {
+  "id": 35,
+  "name": "Sinharaja Forest",
+  "region": "Wildlife",
+  "coordinates": [
+   6.405,
+   80.422
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Wildlife",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 15,
+  "hidden_gem_pair": {
+   "name": "Kanneliya Forest",
+   "coordinates": [
+    6.25,
+    80.333
+   ],
+   "entry_fee_usd": 5
+  },
+  "description": "UNESCO-listed primary tropical rainforest teeming with endemic birds, orchids, and waterfalls.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_%2825674474901%29.jpg/960px-20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_%2825674474901%29.jpg"
+ },
+ {
+  "id": 36,
+  "name": "Bundala National Park",
+  "region": "Wildlife",
+  "coordinates": [
+   6.197,
+   81.209
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Wildlife"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 20,
+  "hidden_gem_pair": {
+   "name": "Kalametiya Bird Sanctuary",
+   "coordinates": [
+    6.085,
+    80.94
+   ],
+   "entry_fee_usd": 5
+  },
+  "description": "Coastal wetland biosphere where thousands of migratory flamingos gather across shimmering lagoons.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wildlife_Preserve_Near_Kirinda%2C_Sri_Lanka.jpg/960px-Wildlife_Preserve_Near_Kirinda%2C_Sri_Lanka.jpg"
+ },
+ {
+  "id": 37,
+  "name": "Wasgamuwa",
+  "region": "Wildlife",
+  "coordinates": [
+   7.72,
+   80.93
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Wildlife",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Mahiyanganaya Temple",
+   "coordinates": [
+    7.333,
+    80.99
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Tranquil riverine national park known for large herds of elephants and sloth bear habitat.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/WasgamuwaNationalPark-September2014_%281%29.JPG/960px-WasgamuwaNationalPark-September2014_%281%29.JPG"
+ },
+ {
+  "id": 38,
+  "name": "Adam's Peak",
+  "region": "Hill Country",
+  "coordinates": [
+   6.8096,
+   80.4994
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Culture",
+   "Hill Country"
+  ],
+  "estimated_hours": 7,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Gartmore Falls",
+   "coordinates": [
+    6.826,
+    80.545
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Sacred 2,243m peak famed for its candlelit night pilgrimage and breathtaking shadow-pyramid sunrise.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sri_Pada.JPG/960px-Sri_Pada.JPG"
+ },
+ {
+  "id": 39,
+  "name": "Knuckles Range",
+  "region": "Hill Country",
+  "coordinates": [
+   7.456,
+   80.785
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Hill Country",
+   "Wildlife"
+  ],
+  "estimated_hours": 8,
+  "entry_fee_usd": 10,
+  "hidden_gem_pair": {
+   "name": "Riverston Peak",
+   "coordinates": [
+    7.529,
+    80.739
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Dramatic UNESCO mountain wilderness with misty cloud forests, terraced villages, and hidden falls.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Knuckles_Range.JPG/960px-Knuckles_Range.JPG"
+ },
+ {
+  "id": 40,
+  "name": "Hatton",
+  "region": "Hill Country",
+  "coordinates": [
+   6.8917,
+   80.5955
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "St. Clair's Falls",
+   "coordinates": [
+    6.947,
+    80.65
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Picturesque Pekoe Trail tea hub encircling the emerald waters of Castlereagh Reservoir.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sri_Lanka_-_084_-_Upcoming_tunnel_%281684694861%29.jpg/960px-Sri_Lanka_-_084_-_Upcoming_tunnel_%281684694861%29.jpg"
+ },
+ {
+  "id": 41,
+  "name": "Haputale",
+  "region": "Hill Country",
+  "coordinates": [
+   6.7681,
+   80.9511
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 2,
+  "hidden_gem_pair": {
+   "name": "Adisham Bungalow",
+   "coordinates": [
+    6.774,
+    80.927
+   ],
+   "entry_fee_usd": 2
+  },
+  "description": "Cliff-hugging ridge town home to Lipton's Seat, sweeping cloud-valley views across seven provinces.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Haputale_town_01_640.jpg"
+ },
+ {
+  "id": 42,
+  "name": "Bandarawela",
+  "region": "Hill Country",
+  "coordinates": [
+   6.83,
+   80.988
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Culture"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Bambarakanda Falls",
+   "coordinates": [
+    6.774,
+    80.831
+   ],
+   "entry_fee_usd": 1
+  },
+  "description": "Crisp highland retreat with colonial charm, pine forests, and the ancient Dowa rock temple.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bambarakanda_Waterfall.jpg/960px-Bambarakanda_Waterfall.jpg"
+ },
+ {
+  "id": 43,
+  "name": "Badulla",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9934,
+   81.055
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Culture"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 2,
+  "hidden_gem_pair": {
+   "name": "Bogoda Wooden Bridge",
+   "coordinates": [
+    6.925,
+    81.016
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Lush valley town guarded by thundering Dunhinda Falls and the historic Muthiyangana temple.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Dunhinda.jpg"
+ },
+ {
+  "id": 44,
+  "name": "Matale",
+  "region": "Hill Country",
+  "coordinates": [
+   7.4675,
+   80.6234
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Hill Country"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 2,
+  "hidden_gem_pair": {
+   "name": "Sembuwatta Lake",
+   "coordinates": [
+    7.434,
+    80.696
+   ],
+   "entry_fee_usd": 3
+  },
+  "description": "Fragrant spice-garden district gateway to the Knuckles peaks and Aluvihare cave monastery.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Matale_city_skyline.jpg"
+ },
+ {
+  "id": 45,
+  "name": "Kitulgala",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9896,
+   80.417
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Wildlife"
+  ],
+  "estimated_hours": 5,
+  "entry_fee_usd": 25,
+  "hidden_gem_pair": {
+   "name": "Belilena Cave",
+   "coordinates": [
+    6.996,
+    80.435
+   ],
+   "entry_fee_usd": 2
+  },
+  "description": "Sri Lanka's adrenaline capital for white-water rafting, canyoning, and prehistoric rainforest caves.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SL01kitulgala.jpg"
+ },
+ {
+  "id": 46,
+  "name": "Tangalle",
+  "region": "South Coast",
+  "coordinates": [
+   6.024,
+   80.794
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Wildlife"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Goyambokka Beach",
+   "coordinates": [
+    6.008,
+    80.785
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Unspoiled southern coastline of golden palm-lined coves and Rekawa nighttime turtle nesting.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TangalleBeach.JPG/960px-TangalleBeach.JPG"
+ },
+ {
+  "id": 47,
+  "name": "Hiriketiya",
+  "region": "South Coast",
+  "coordinates": [
+   5.963,
+   80.707
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Adventure"
+  ],
+  "estimated_hours": 6,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Dikwella Beach",
+   "coordinates": [
+    5.966,
+    80.69
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Chic horseshoe bay adored by surfers, digital nomads, and specialty coffee lovers.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Budda_Dickwella_Sri_Lanka.jpg"
+ },
+ {
+  "id": 48,
+  "name": "Dondra Head",
+  "region": "South Coast",
+  "coordinates": [
+   5.9206,
+   80.5886
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "vibe_tags": [
+   "Beaches",
+   "Culture"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 2,
+  "hidden_gem_pair": {
+   "name": "Polhena Reef",
+   "coordinates": [
+    5.939,
+    80.526
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Southernmost point of Sri Lanka topped by an iconic white 19th-century lighthouse.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dondra_Head_Lighthouse_-_ATennakoon.jpg"
+ },
+ {
+  "id": 49,
+  "name": "Ratnapura",
+  "region": "Hill Country",
+  "coordinates": [
+   6.6828,
+   80.3992
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Hill Country"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Bopath Ella Falls",
+   "coordinates": [
+    6.752,
+    80.369
+   ],
+   "entry_fee_usd": 1
+  },
+  "description": "Legendary City of Gems framed by sapphire mines, rubber estates, and Bo-leaf waterfalls.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bopath_Ella_Falls_-_panoramio.jpg"
+ },
+ {
+  "id": 50,
+  "name": "Kataragama",
+  "region": "South Coast",
+  "coordinates": [
+   6.4133,
+   81.3328
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   12
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Wildlife"
+  ],
+  "estimated_hours": 4,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Sithulpawwa Rock Temple",
+   "coordinates": [
+    6.394,
+    81.471
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Sacred pilgrimage town uniting Buddhist, Hindu, and Muslim heritage beside the Menik River.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kataragama_entrance.jpg/960px-Kataragama_entrance.jpg"
+ },
+ {
+  "id": 51,
+  "name": "Gregory Lake",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9571,
+   80.782
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 1,
+  "hidden_gem_pair": {
+   "name": "Gregory Park Sunset Lawn",
+   "coordinates": [
+    6.954,
+    80.785
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Iconic Nuwara Eliya lake for speedboating, swan pedal boats, horse rides, and lakeside picnics.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gregory_Lake_Nuwara_Eliya_01.jpg/960px-Gregory_Lake_Nuwara_Eliya_01.jpg"
+ },
+ {
+  "id": 52,
+  "name": "Hakgala Botanical Garden",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9255,
+   80.822
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Culture"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 10,
+  "hidden_gem_pair": {
+   "name": "Hakgala Rose Terrace",
+   "coordinates": [
+    6.926,
+    80.824
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Second-largest botanical garden in Sri Lanka famed for rose gardens, orchids, and giant cedars.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hakgala_Botanical_Garden.jpg"
+ },
+ {
+  "id": 53,
+  "name": "Victoria Park",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9708,
+   80.7685
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Wildlife"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 1,
+  "hidden_gem_pair": {
+   "name": "Galway's Land National Park",
+   "coordinates": [
+    6.968,
+    80.779
+   ],
+   "entry_fee_usd": 10
+  },
+  "description": "Lush century-old town park beloved for spring blooms, calm paths, and rare migratory birds.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Victoria_Park%2C_by_Sandunruki.jpg/960px-Victoria_Park%2C_by_Sandunruki.jpg"
+ },
+ {
+  "id": 54,
+  "name": "Lover's Leap Falls",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9795,
+   80.7931
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Pedro Forest Trail",
+   "coordinates": [
+    6.976,
+    80.79
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Graceful 30m waterfall tumbling over granite cliffs right behind the Pedro tea estates.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Loversleap_waterfall.jpg/960px-Loversleap_waterfall.jpg"
+ },
+ {
+  "id": 55,
+  "name": "Pedro Tea Estate",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9675,
+   80.7925
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Culture"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 3,
+  "hidden_gem_pair": {
+   "name": "Damro Labookellie Tea Lounge",
+   "coordinates": [
+    7.018,
+    80.722
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Historic 1885 tea factory offering guided processing tours and fresh high-grown Ceylon tea tastings.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tea_plantation_Haputale.jpg/960px-Tea_plantation_Haputale.jpg"
+ },
+ {
+  "id": 56,
+  "name": "Ambewela Farm",
+  "region": "Hill Country",
+  "coordinates": [
+   6.8833,
+   80.8
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Wildlife"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 2,
+  "hidden_gem_pair": {
+   "name": "New Zealand Farm Pastures",
+   "coordinates": [
+    6.875,
+    80.805
+   ],
+   "entry_fee_usd": 2
+  },
+  "description": "Misty highland meadows known as Little New Zealand with dairy farms, windmills, and fresh milk.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ambewela_farm_%28Cattle%29.jpg/960px-Ambewela_farm_%28Cattle%29.jpg"
+ },
+ {
+  "id": 57,
+  "name": "Seetha Amman Temple",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9325,
+   80.8115
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Culture",
+   "Hill Country"
+  ],
+  "estimated_hours": 1,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Sita Eliya Stream",
+   "coordinates": [
+    6.932,
+    80.812
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Colorful Hindu kovil steeped in Ramayana legend beside a cool stream near Hakgala.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Seetha_Amman_Temple_Seetha_Eliya.jpg/960px-Seetha_Amman_Temple_Seetha_Eliya.jpg"
+ },
+ {
+  "id": 58,
+  "name": "Moon Plains",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9522,
+   80.8178
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure",
+   "Wildlife"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 3,
+  "hidden_gem_pair": {
+   "name": "Mini World's End Moon Plains",
+   "coordinates": [
+    6.95,
+    80.819
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "High-altitude plateau with a 360° viewpoint overlooking nine major peaks including Pidurutalagala.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nuwara_Eliya_Moon_Plains.jpg/960px-Nuwara_Eliya_Moon_Plains.jpg"
+ },
+ {
+  "id": 59,
+  "name": "Bomburu Ella Falls",
+  "region": "Hill Country",
+  "coordinates": [
+   6.939,
+   80.838
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Hill Country"
+  ],
+  "estimated_hours": 3,
+  "entry_fee_usd": 1,
+  "hidden_gem_pair": {
+   "name": "Upper Bomburu Pool",
+   "coordinates": [
+    6.94,
+    80.836
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Widest waterfall in Sri Lanka — a dramatic cluster of cascades deep in mossy forest.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bomburu_ella_falls.jpg/960px-Bomburu_ella_falls.jpg"
+ },
+ {
+  "id": 60,
+  "name": "Devon Falls",
+  "region": "Hill Country",
+  "coordinates": [
+   6.951,
+   80.6305
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country"
+  ],
+  "estimated_hours": 1,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Devon Tea Viewpoint",
+   "coordinates": [
+    6.952,
+    80.629
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Famous 97m Veil of the Valley waterfall framed by sweeping emerald tea plantations.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/UG-LK_Photowalk_-_2018-03-25_-_Devon_Falls_%282%29.jpg/960px-UG-LK_Photowalk_-_2018-03-25_-_Devon_Falls_%282%29.jpg"
+ },
+ {
+  "id": 61,
+  "name": "St. Clair's Falls",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9472,
+   80.65
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country"
+  ],
+  "estimated_hours": 1,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Maha Ella Lower Deck",
+   "coordinates": [
+    6.946,
+    80.651
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Nicknamed the Little Niagara of Sri Lanka — a wide twin cascade along the scenic Talawakele road.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/UG-LK_Photowalk_-_2018-03-25_-_St_Clairs_Falls_%281%29.jpg/960px-UG-LK_Photowalk_-_2018-03-25_-_St_Clairs_Falls_%281%29.jpg"
+ },
+ {
+  "id": 62,
+  "name": "Ramboda Falls",
+  "region": "Hill Country",
+  "coordinates": [
+   7.0566,
+   80.7037
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 1,
+  "hidden_gem_pair": {
+   "name": "Ramboda Tunnel Viewpoint",
+   "coordinates": [
+    7.055,
+    80.701
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Spectacular 109m tiered waterfall along the misty Kandy–Nuwara Eliya mountain pass.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SL_NuwaraEDistrict_asv2020-01_img08_Lower_Ramboda_Falls.jpg/960px-SL_NuwaraEDistrict_asv2020-01_img08_Lower_Ramboda_Falls.jpg"
+ },
+ {
+  "id": 63,
+  "name": "Shanthipura Viewpoint",
+  "region": "Hill Country",
+  "coordinates": [
+   6.985,
+   80.771
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Adventure"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Shanthipura Sunrise Tower",
+   "coordinates": [
+    6.986,
+    80.772
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Highest village in Sri Lanka (2,000m) offering cloud-level sunrise views over Nuwara Eliya.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nuwara_Eliya_2013_06.JPG/960px-Nuwara_Eliya_2013_06.JPG"
+ },
+ {
+  "id": 64,
+  "name": "Single Tree Hill",
+  "region": "Hill Country",
+  "coordinates": [
+   6.948,
+   80.766
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Adventure",
+   "Hill Country"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Single Tree Forest Temple",
+   "coordinates": [
+    6.95,
+    80.765
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Easy scenic climb through tea estates to panoramic views of Gregory Lake and Horton Plains.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Single_Tree_Hill_Nuwara_Eliya_-_panoramio.jpg/960px-Single_Tree_Hill_Nuwara_Eliya_-_panoramio.jpg"
+ },
+ {
+  "id": 65,
+  "name": "Nanu Oya",
+  "region": "Hill Country",
+  "coordinates": [
+   6.9395,
+   80.7425
+  ],
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "vibe_tags": [
+   "Hill Country",
+   "Culture"
+  ],
+  "estimated_hours": 2,
+  "entry_fee_usd": 0,
+  "hidden_gem_pair": {
+   "name": "Nanu Oya Falls",
+   "coordinates": [
+    6.938,
+    80.739
+   ],
+   "entry_fee_usd": 0
+  },
+  "description": "Charming misty hill-country railway station — the scenic gateway connecting Ella and Kandy trains.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/NanuOya-September2012.JPG/960px-NanuOya-September2012.JPG"
+ }
+]
